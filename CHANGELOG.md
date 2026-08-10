@@ -2,6 +2,15 @@
 
 All notable changes to `@f-keys/tip-widget` are documented here. This project follows [Semantic Versioning](https://semver.org).
 
+## [0.1.2] — 2026-07-16
+
+### Fixed
+- **Parse-order race.** `<tip-stream>` now renders correctly even when its `<script src>` is loaded *before* the element (e.g. in `<head>`). Upgrading mid-parse could previously run before the inline JSON config child existed, erroring with "no valid payment methods." It now waits for the config via `MutationObserver` with a `DOMContentLoaded` fallback — so the "paste the script anywhere" promise actually holds. Verified in-browser under script-before-element ordering.
+
+### Added
+- Optional `tip-alert.js` add-on: on-screen "tip received" overlay (`TipAlert.notify` / `.test`) and an experimental public-explorer watcher (`TipAlert.watch`). Opt-in and separate — the core widget still makes zero network calls.
+- `examples/` folder: plain HTML, React, WordPress, OBS, and a live-alert demo.
+
 ## [0.1.1] — 2026-07-16
 
 ### Added

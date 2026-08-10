@@ -1,6 +1,6 @@
 {
   "name": "@f-keys/tip-widget",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Embeddable multi-method tip QR web component for streamers and creators. One <script> tag, zero dependencies, nothing leaves the browser. Deep-links to crypto (BIP-21) + PayPal, Cash App, Venmo, Ko-fi. No account, no custody, no fees.",
   "keywords": [
     "tip",
@@ -41,6 +41,7 @@
   "jsdelivr": "tip-stream.js",
   "files": [
     "tip-stream.js",
+    "tip-alert.js",
     "README.md",
     "LICENSE",
     "SECURITY.md",
