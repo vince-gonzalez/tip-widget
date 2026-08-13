@@ -2,6 +2,11 @@
 
 All notable changes to `@f-keys/tip-widget` are documented here. This project follows [Semantic Versioning](https://semver.org).
 
+## [0.1.3] — 2026-08-13
+
+### Added
+- `custom-elements.json` (Custom Elements Manifest) describing `<tip-stream>`'s attributes and the `tip-select` event, plus a `customElements` field in `package.json`. Lets catalogs (e.g. webcomponents.org) and editors render a real API page. No runtime changes.
+
 ## [0.1.2] — 2026-07-16
 
 ### Fixed
