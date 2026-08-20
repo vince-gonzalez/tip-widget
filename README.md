@@ -1,4 +1,17 @@
-# @f-keys/tip-widget — `<tip-stream>`
+```
+╔════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                            ║
+║          ████████╗██╗██████╗     ██╗    ██╗██╗██████╗  ██████╗ ███████╗████████╗           ║
+║          ╚══██╔══╝██║██╔══██╗    ██║    ██║██║██╔══██╗██╔════╝ ██╔════╝╚══██╔══╝           ║
+║             ██║   ██║██████╔╝    ██║ █╗ ██║██║██║  ██║██║  ███╗█████╗     ██║              ║
+║             ██║   ██║██╔═══╝     ██║███╗██║██║██║  ██║██║   ██║██╔══╝     ██║              ║
+║             ██║   ██║██║         ╚███╔███╔╝██║██████╔╝╚██████╔╝███████╗   ██║              ║
+║             ╚═╝   ╚═╝╚═╝          ╚══╝╚══╝ ╚═╝╚═════╝  ╚═════╝ ╚══════╝   ╚═╝              ║
+║                                                                                            ║
+║                     one custom element, and the page has a tip button                      ║
+║                                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════════════════════╝
+```
 
 [![npm](https://img.shields.io/npm/v/@f-keys/tip-widget)](https://www.npmjs.com/package/@f-keys/tip-widget)
 [![license](https://img.shields.io/npm/l/@f-keys/tip-widget)](./LICENSE)
@@ -117,3 +130,30 @@ document.querySelector("tip-stream")
 MIT © [F-Keys](https://f-keys.com). Bundled QR encoder © Kazuhiko Arase (MIT).
 
 `<tip-stream>` is part of [TipStreams](https://tipstreams.com), a flagship project of **F-Keys** — a studio that ships portable creator widgets.
+
+---
+
+```
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║      ███████╗      ██╗  ██╗███████╗██╗   ██╗███████╗       ║
+║      ██╔════╝      ██║ ██╔╝██╔════╝╚██╗ ██╔╝██╔════╝       ║
+║      █████╗  █████╗█████╔╝ █████╗   ╚████╔╝ ███████╗       ║
+║      ██╔══╝  ╚════╝██╔═██╗ ██╔══╝    ╚██╔╝  ╚════██║       ║
+║      ██║           ██║  ██╗███████╗   ██║   ███████║       ║
+║      ╚═╝           ╚═╝  ╚═╝╚══════╝   ╚═╝   ╚══════╝       ║
+║                                                            ║
+║               ·   C  R  E  A  T  I  V  E   ·               ║
+║                                                            ║
+║          ────────────────────────────────────────          ║
+║                                                            ║
+║                      Vincent Gonzalez                      ║
+║                         f-keys.com                         ║
+║                 ORCID 0009-0005-3640-014X                  ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+Part of [F-Keys](https://f-keys.com) — independent hardware, software
+and internet products. See the [working log](https://f-keys.com/log/)
+and [live status](https://f-keys.com/status/).
